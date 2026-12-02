@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:39:27.558240+00:00",
+  "updated_at": "2026-12-02T06:58:24.564389+00:00",
   "source": "Octopus half-hourly grid imports",
   "months": [
     {
@@ -141,11 +141,25 @@
       "total_gbp": 283.56,
       "cost_status": "api_calculated",
       "tariff": "Octopus Cosy"
+    },
+    {
+      "month": "2026-11",
+      "kwh_rounded_100": 1900,
+      "daily_average_kwh": 63.0,
+      "highest_24h_kwh": 100.6,
+      "highest_30m_kwh": 4.25,
+      "status": "verified",
+      "intervals": 1440,
+      "energy_gbp": 436.86,
+      "standing_gbp": 16.98,
+      "total_gbp": 453.84,
+      "cost_status": "api_calculated",
+      "tariff": "Octopus Cosy"
     }
   ],
   "annual_peaks": {
     "year": 2026,
-    "through_month": "2026-10",
+    "through_month": "2026-11",
     "highest_24h_kwh": 124.8,
     "highest_30m_kwh": 5.74,
     "highest_30m_average_kw": 11.47
