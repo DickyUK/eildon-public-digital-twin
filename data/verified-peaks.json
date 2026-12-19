@@ -1,9 +1,9 @@
 {
   "status": "verified",
   "window_days": 35,
-  "updated_at": "2026-12-18T15:47:45.352104+00:00",
+  "updated_at": "2026-12-19T15:00:04.476562+00:00",
   "rolling_24h": {
-    "kwh": 100.3
+    "kwh": 97.7
   },
   "half_hour": {
     "kwh": 3.73,
