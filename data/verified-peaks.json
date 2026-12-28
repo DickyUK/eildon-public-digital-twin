@@ -1,13 +1,13 @@
 {
   "status": "verified",
   "window_days": 35,
-  "updated_at": "2026-12-27T16:15:25.757471+00:00",
+  "updated_at": "2026-12-28T20:04:16.832508+00:00",
   "rolling_24h": {
     "kwh": 97.7
   },
   "half_hour": {
-    "kwh": 3.73,
-    "average_kw": 7.45
+    "kwh": 3.64,
+    "average_kw": 7.29
   },
   "source": "Rounded aggregate of Octopus grid imports"
 }
